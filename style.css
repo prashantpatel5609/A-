@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    padding: 1%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    
+}
+.box1{
+    height: 100%;
+    width: 70%;
+    background-color: #fac50a;
+    position: relative;
+}
+.box2{
+    height: 100%;
+    width: 40%;
+    background-color: #fde8b7;
+    
+}
+.box1 img{
+    height: 60px;
+    width: 100px;
+    object-fit: cover;
+    top: 0%;
+}
+.ri-menu-line{
+    position: absolute;
+    right: 3%;
+    top: 4%;
+    font-size: 30px;
+}
+h4{
+    font-size: 15px;
+}
+h1{
+    font-size: 60px;
+    font-weight: bold;
+   
+}
+p{
+    font-size: 20px;
+    width: 60%;
+    margin-top: 20px;
+    font-weight: ;
+}
+.text{
+    position: absolute;
+    top: 33%;
+    left: 10%;
+}
+.box2 img{
+    height: 400px;
+    width: 300px;
+    transform: translate(-50%);
+     margin-top: 25%;
+    object-fit: cover;
+}
